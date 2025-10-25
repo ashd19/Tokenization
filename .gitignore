@@ -1,5 +1,6 @@
 # dependencies
 node_modules
+docs.md
 
 # yarn
 .yarn/*
@@ -8,7 +9,6 @@ node_modules
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
-
 # eslint
 .eslintcache
 
